@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Vice Chancellor's Office — A Digital Chief of Staff</title>
+<style>
+  :root{
+    --bg:#0A1628; --surface:#132847; --accent:#D4A017; --highlight:#F5C842;
+    --text:#E8ECF4; --muted:#8B95A7; --border:rgba(212,160,23,.18);
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  body{background:var(--bg);color:var(--text);font-family:'Inter',-apple-system,Segoe UI,Roboto,sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased;}
+  .page{max-width:960px;margin:0 auto;padding:48px 40px;}
+  /* Animated navy+gold hero */
+  .hero{position:relative;overflow:hidden;border:1px solid var(--border);border-radius:18px;
+    background:linear-gradient(135deg,#0d1f3a 0%,#132a47 45%,#0f2a4a 70%,#0a2232 100%);
+    padding:44px 42px 36px;}
+  .hero::before{content:"";position:absolute;inset:-40%;background:
+    radial-gradient(closest-side at 18% 28%, rgba(212,160,23,.16), transparent 45%),
+    radial-gradient(closest-side at 82% 70%, rgba(245,200,66,.12), transparent 45%),
+    radial-gradient(closest-side at 60% 20%, rgba(212,160,23,.08), transparent 40%);
+    animation:drift 14s ease-in-out infinite alternate;}
+  @keyframes drift{0%{transform:translateY(0) scale(1);}100%{transform:translateY(-4%) scale(1.06);}}
+  .hero>*{position:relative;z-index:1;}
+  .kag{align-items:center;display:flex;gap:10px;font-size:13px;letter-spacing:.22em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:14px;}
+  .kag .dot{width:9px;height:9px;border-radius:50%;background:var(--accent);box-shadow:0 0 14px var(--accent);}
+  h1{font-size:40px;line-height:1.12;letter-spacing:-.02em;font-weight:800;color:#fff;}
+  h1 span{background:linear-gradient(90deg,var(--gold),var(--accent));-webkit-background-clip:text;background-clip:text;color:transparent;}
+  .sub{margin-top:16px;font-size:17px;color:var(--muted,var(--text));max-width:640px;opacity:.92;}
+  .tag{display:inline-block;margin-top:22px;padding:9px 16px;border-radius:999px;background:rgba(212,160,23,.14);border:1px solid var(--border);color:var(--gold);font-size:13px;font-weight:600;letter-spacing:.02em;}
+  /* section headers */
+  .sec{margin-top:44px;}
+  .sec h2{font-size:22px;font-weight:700;letter-spacing:-.01em;color:#fff;display:flex;align-items:center;gap:12px;}
+  .sec h2 .no{width:30px;height:30px;border-radius:9px;background:linear-gradient(135deg,var(--gold),var(--accent));color:#0A1628;display:flex;align-items:center;justify-content:center;font-size:15px;font-weight:800;}
+  .sec p.lead{margin-top:10px;color:var(--text);max-width:700px;opacity:.9;}
+  /* workflow cards */
+  .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:20px;}
+  .card{background:var(--surface);border:1px solid var(--border);border-radius:14px;padding:20px 20px;
+    box-shadow:0 10px 30px rgba(0,0,0,.25);}
+  .card b{color:var(--gold);font-size:15px;display:block;margin-bottom:6px;}
+  .card p{font-size:13.5px;color:#c8d2e2;opacity:.95;}
+  /* office stack */
+  .stack{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px;}
+  .stack .card p{font-size:13px;}
+  /* two col */
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px;}
+  /* trust */
+  .trust{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:20px;}
+  .trust .card{text-align:center;padding:16px 12px;}
+  .trust .card b{font-size:17px;}
+  /* pilot */
+  .pilot{margin-top:20px;border:1px solid rgba(245,200,66,.35);background:linear-gradient(180deg,rgba(212,175,23,.10),rgba(212,175,23,.02));border-radius:14px;padding:24px;}
+  .pilot h3{color:var(--gold);font-size:18px;font-weight:700;margin-bottom:10px;}
+  .pilot ol{margin-left:18px;color:#dbe4f2;font-size:14.5px;}
+  .pilot ol li{margin:7px 0;}
+  .pilot b{color:#fff;}
+  footer{margin-top:48px;text-align:center;color:var(--muted);font-size:12.5px;letter-spacing:.02em;border-top:1px solid rgba(212,160,23,.10);padding-top:20px;}
+  @media(max-width:720px){.grid,.cols,.stack,.trust{grid-template-columns:1fr;}.page{padding:28px 18px;}h1{font-size:30px;}}
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="kicker"><span class="dot"></span> KAG East University &nbsp;·&nbsp; Office of the Vice Chancellor</div>
+    <h1>A Digital Chief of Staff<br>for the <span>Vice Chancellor's Office</span></h1>
+    <p class="sub">An always-on assistant for Kyle, Celestine, and the driving team — one that reads the email, keeps the calendar, drafts the replies, remembers every project, and never drops a ball. Reachable by voice, from anywhere.</p>
+    <span class="tag">Built &amp; run inside the University's @east.ac.ke workspace · Data secured</span>
+  </div>
+
+  <!-- WORKFLOWS -->
+  <div class="sec">
+    <h2><span class="no">1</span>What the office gains, every day</h2>
+    <div class="grid">
+      <div class="card"><b>📥 Inbox, on top of you</b><p>Reads incoming email, surfaces the 3–5 that matter, drafts a reply in the VC's voice. Kyle or Celestine approves in one tap — the typing disappears.</p></div>
+      <div class="card"><b>📅 Appointments that never slip</b><p>Hermes sees every invite, checks conflicts, blocks time, and reminds at the right moment. No missed meeting or double-booking — ever.</p></div>
+      <div class="card"><b>🗣️ Just speak, it's done</b><p>From the car or in a meeting: the VC talks, the reply/memo/reminder is produced. It does the grinding; the decisions stay with him.</p></div>
+      <div class="card"><b>📝 Meetings → done tasks</b><p>Notes or audio in, action items out — with owners and due dates, and it automatically chases follow-ups so nothing agreed is forgotten.</p></div>
+      <div class="card"><b>📊 Sheets that update themselves</b><p>Agendas, attendance, budget trackers, board packs, reports — described in plain English, the sheet is updated for the team.</p></div>
+      <div class="card"><b>🧠 Everything in memory</b><p>One shared memory of every project, department, and decision. Nothing to re-explain — it grows as the University grows.</p></div>
+    </div>
+  </div>
+
+  <!-- HOW YOU REACH IT -->
+  <div class="sec">
+    <h2><span class="no">2</span>How you reach it — wherever you are</h2>
+    <div class="stack">
+      <div class="card"><b>💬 WhatsApp (the VC's line)</b><p>Voice + text on the phone everyone already has. Dictate a reply in the car; it's done.</p></div>
+      <div class="card"><b>🖥️ The office console (assistant's desk)</b><p>A clean desktop/web workspace for Celeste — drafts, queue, files, the full picture.</p></div>
+      <div class="card"><b>📱 Anywhere</b><p>From home or phone, same memory, same work. "Access it anywhere" — genuinely.</p></div>
+    </div>
+  </div>
+
+  <!-- HOW IT RUNS -->
+  <div class="sec">
+    <h2><span class="no">2</span>How it runs — sound, and fully inside KAG East</h2>
+    <div class="cols">
+      <div class="card"><b>🤖 Hermes — the brain &amp; hands</b><p>Reads, decides, drafts, writes to Sheets, reminds, and remembers. Domain-locked to <span style="color:var(--gold)">@east.ac.ke</span>; access controlled; data stays with the University.</p></div>
+      <div class="card"><b>🔗 Quiet wiring (n8n)</b><p>Runs on schedule (cron), triggers it on arrivals, connects the apps — the boring plumbing handled automatically, at no cost to you.</p></div>
+    </div>
+  </div>
+
+  <!-- TRUST -->
+  <div class="sec">
+    <h2><span class="no">3</span>Trust — it's built for an office like this</h2>
+    <div class="trust">
+      <div class="card"><b>🔒</b><p>Credentials</p></div>
+      <div class="card"><b>🏛️</b><p>Inside the Uni workspace</p></div>
+      <div class="card"><b>📁</b><p>Auditable trail</p></div>
+      <div class="card"><b>👍</b><p>You keep every decision</p></div>
+    </div>
+  </div>
+
+  <!-- PILOT -->
+  <div class="sec">
+    <h2><span class="no">4</span>A measured way to begin — 2-week pilot</h2>
+    <div class="pilot">
+      <h3>One simple promise, delivered quietly</h3>
+      <ol>
+        <li><b>Every Monday morning</b>, the VC receives a 5-minute brief — a summary of his own inbox &amp; calendar, and the file to skim before his day.</li>
+        <li><b>No missed appointments</b> — the calendar is watched and reminders arrive before he needs them, not after.</li>
+        <li><b>Draft replies ready</b> by 9am for Celeste to review — she keeps the judgment, she loses the typing.</li>
+      </ol>
+      <p style="margin-top:14px;color:#c8d2e2;font-size:14px;">If the pilot delivers those three, we grow from there — scheduling, minutes-to-tasks, reporting, approvals. If it does not, it is simply switched off. No rebuild, no waste.</p>
+    </div>
+  </div>
+
+  <footer>Prepared by the Vice Chancellor's Office · KAG East University · pilot ready soon</footer>
+
+</div>
+</body>
+</html>
